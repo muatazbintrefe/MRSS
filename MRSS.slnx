@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="App/App.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Infrastucther/Infrastucther.csproj" />
+  <Project Path="MRSS/MRSS.csproj" />
+</Solution>
